@@ -21,3 +21,15 @@
   for = "/"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# Dec 22, 2026: old June schedule. Forwards to the teams and games page. Remove this block to bring the page back.
+[[redirects]]
+  from = "/"
+  to = "https://videos.sivarsports.com/"
+  status = 302
+  force = true
+[[redirects]]
+  from = "/*"
+  to = "https://videos.sivarsports.com/"
+  status = 302
+  force = true
